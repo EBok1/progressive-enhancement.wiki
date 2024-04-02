@@ -1,1 +1,17 @@
 Welcome to the progressive-enhancement wiki!
+
+## Inhoudsopgave
+- [Analyseren](https://github.com/EBok1/the-web-is-for-everyone-interactive-functionality/wiki/1.Analyseren)
+- [Ontwerpen](https://github.com/EBok1/the-web-is-for-everyone-interactive-functionality/wiki/2.Ontwerpen)
+- [Bouwen](https://github.com/EBok1/the-web-is-for-everyone-interactive-functionality/wiki/3.Bouwen)
+- [Integreren](https://github.com/EBok1/the-web-is-for-everyone-interactive-functionality/wiki/4.Integreren)
+- [Testen](https://github.com/EBok1/the-web-is-for-everyone-interactive-functionality/wiki/5.Testen)
+- [Feedback](https://github.com/EBok1/the-web-is-for-everyone-interactive-functionality/wiki/Feedback)
+
+## Definition of done 
+- [ ] Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express, EJS en een REST API en HTML, CSS en misschien client-side JS
+- [ ] Jouw gebruikers kunnen iets achterlaten of toevoegen op jouw website (user generated content)
+- [ ] Je website is online gepubliceerd
+- [ ] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
+- [ ] Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki
+- [ ] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast
